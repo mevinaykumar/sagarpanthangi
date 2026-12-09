@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dynamics Notes</title>
+<meta name="claude:search" content="A static responsive Dynamics 365 blog built with Bootstrap, with sample articles, a big logo header, category links in tidy rows, search, pagination and a profile sidebar.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="container py-4">
+    <div class="row align-items-center gy-3">
+      <div class="col-md-7 text-center text-md-start">
+        <a class="logo" href="#home" aria-label="Dynamics Notes home">
+          <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="16" fill="#ffc857"/><path d="M18 14h15c11 0 18 7 18 18s-7 18-18 18H18z" fill="#171b45"/><path d="M28 24h5c5 0 8 3 8 8s-3 8-8 8h-5z" fill="#ffc857"/><circle cx="50" cy="14" r="5" fill="#171b45"/></svg>
+          <span class="wordmark"><b>Dynamics</b><i>Notes</i></span>
+        </a>
+      </div>
+      <div class="col-md-5"><input id="search" class="form-control form-control-lg" type="search" placeholder="Search articles" aria-label="Search articles"></div>
+    </div>
+  </div>
+  <nav class="container pb-3" aria-label="Main"><ul id="nav" class="row row-cols-3 row-cols-md-auto g-2 list-unstyled justify-content-center justify-content-md-start m-0"></ul></nav>
+</header>
+<div class="container py-4"><div class="row g-4"><main id="main" class="col-lg-8"></main><aside id="side" class="col-lg-4"></aside></div></div>
+<footer class="text-center py-4">© 2026 Dynamics Notes</footer>
+<script>document.documentElement.dataset.bsTheme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';</script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
